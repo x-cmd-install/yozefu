@@ -48,12 +48,12 @@ Total: **19,955** lines of code across **221** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 2 | 21 | 1 | 2 | 1 | 21 |
-| 360d | 2025-12-30 | 9 | 75 | 1 | 9 | 2 | 98 |
-| last720d | 2025-01-04 | 30 | 163 | 2 | 21 | 3 | 330 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 2 | 21 | 1 | 2 | 1 | 21 |
+| 360d | 2025-12-31 | 9 | 75 | 1 | 9 | 2 | 98 |
+| last720d | 2025-01-05 | 30 | 163 | 2 | 21 | 3 | 325 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for yozefu lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:24:38Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:02:38Z._
